@@ -2,6 +2,7 @@
 
 members = [
     "tui_calculator",
+    "t_calculator"
 ]
 
 [workspace.dependencies]
