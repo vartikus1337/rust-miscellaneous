@@ -1,0 +1,5 @@
+[workspace]
+
+members = [
+    "tui_calculator",
+]
