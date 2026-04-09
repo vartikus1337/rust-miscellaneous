@@ -3,3 +3,7 @@
 members = [
     "tui_calculator",
 ]
+
+[workspace.dependencies]
+ratatui = "0.30.0"
+crossterm = "0.29.0"
